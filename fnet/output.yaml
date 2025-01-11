@@ -1,0 +1,17 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: RecursiveKeyModifierOutput
+description: Schema representing the modified object or array output from the recursive key modification process.
+type: ["object", "array"]
+additionalProperties: true
+patternProperties:
+  ".*":
+    type: ["object", "array", "null", "string", "number", "boolean"]
+    description: Represents the value associated with the key, which can be recursively modified.
+$defs:
+  RecursiveStructure:
+    type: ["object", "array"]
+    additionalProperties: true
+    patternProperties:
+      ".*":
+        type: ["object", "array", "null", "string", "number", "boolean"]
+        description: Represents an entry in the object or array. It can be further modified recursively.
