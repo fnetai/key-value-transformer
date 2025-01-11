@@ -1,0 +1,4 @@
+name: key-value-transformer
+
+ai::name: "@fnet/key-value-transformer"
+s::repo.url: https://gitlab.com/fnetai/key-value-transformer.git
