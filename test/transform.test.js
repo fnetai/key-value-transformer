@@ -1,5 +1,5 @@
 import { test, expect } from 'bun:test';
-import transform from '../.workspace/dist/default/esm/index.js';
+import transform from '../.workspace/bun/dist/default/esm/index.js';
 
 test('recursively renames keys, removes entries returning null, and passes full paths', async () => {
   const seenPaths = [];

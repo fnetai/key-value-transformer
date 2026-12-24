@@ -75,7 +75,7 @@ a primitive or `null`).
 ## Build and test
 
 ```bash
-# Build ESM and CJS library outputs into .workspace/dist/
+# Build ESM and CJS library outputs into .workspace/bun/dist/
 fnode build
 
 # Run unit tests against the built ESM output
